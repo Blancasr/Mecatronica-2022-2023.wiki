@@ -9,6 +9,7 @@ Para comenzar veremos la diferencia entre los modelos de gráficos basados en de
 El formato svg es el standard internacional en **XML** utilizado para definir gráficos de 2 dimensiones con código.Todos los ficheros generados con el programa de diseño 2D podrán visualizarse en este standard y podremos interpretar y visualizarlos en forma de código gracias a esto.En el repositorio tenemos un commit con un ejemplo sencillo de un círculo azul en el fichero ejemplo_1.sgv.
 
 # InkScape
-
+Enesta sesión hemos comenzado a aprender las nociones básicas de InkScape como la navegación general por la interfaz, dibujo de líneas por nodos , giro y escalado de estos , trazo y rellleno de formas , colores, operaciones booleanas etc. El fichero en el que se han hecho todas estas pruebas no está disponible ya que lo borre antes de tiempo (*ups*) , pero los retos se pueden ver en el repositorio.
+ 
 
  
