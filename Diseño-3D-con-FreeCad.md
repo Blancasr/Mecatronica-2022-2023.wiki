@@ -1,0 +1,1 @@
+En las clases de esta semana hemos aprendido a utilizar la herrramienta de diseño 3D FreeCad
