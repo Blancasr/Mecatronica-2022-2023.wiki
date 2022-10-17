@@ -11,6 +11,18 @@ Para comenzar apuntaré una lista de atajos que nos serán utiles en un futuro:
 - presionar v + s hace que la vista se acerque al objeto seleccionado
 - Botón derecho para quitar dejar de usar la herramienta que estamos usando
 
+### RETOS
+#### Reto 1: Vista en mosaico 
+Cargamos el ejemplo del domo y hacemos 3 vistas diferentes , una vista frontal, una ortogonal y una planta con el botón de *vista nueva* de la pestaña *ver* y en la pestaña de ventana clickaremos en la opcion de **mosaico**. Con estas opciones podremos ver las tres vistas de un rápido vistazo.
+![Captura de pantalla de 2022-10-17 10-27-49](https://user-images.githubusercontent.com/79047431/196128182-44a699ff-e95e-4b45-b674-8100d199915b.png)
+#### Reto 3: Pieza de mecano
+Crearemos una pieza de mecano con 5 taladros y unas medidas concretas utilizando geometría constructiva.Para ello crearemos un cubo que transformaremos con las medidas adecuadas; a continuación crearemos varios cilindros con el diametro correspondienta al que tendrán los taladros y , tras colocarlos en los sitios indicados haremos una diferencia:
+![Captura de pantalla de 2022-10-17 10-44-19](https://user-images.githubusercontent.com/79047431/196132038-cd629f57-0d16-4662-900a-bdfa9c039a98.png)
+#### Reto 4: Porta Pendrives
+Este retos se parece mucho al anterior, en el que usaremos al geometria constructiva para hacer una pieza porta pendrives de unas medidas concretas. De la misma manera crearemos un varios cubos que combinaremos con diferencias para crear los agujeros necesarios:
+
+ 
+
 ## Sketcher
 La segunda sesión se centró en aprender a usar el sketcher de Freecad , con el que podremos crear bocetos de figuras , que posteriormente podremos extruir y así crear volumenes con formas más complejas.
 
