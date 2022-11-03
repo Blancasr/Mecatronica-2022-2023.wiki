@@ -20,7 +20,10 @@ Crearemos una pieza de mecano con 5 taladros y unas medidas concretas utilizando
 ![Captura de pantalla de 2022-10-17 10-44-19](https://user-images.githubusercontent.com/79047431/196132038-cd629f57-0d16-4662-900a-bdfa9c039a98.png)
 #### Reto 4: Porta Pendrives
 Este retos se parece mucho al anterior, en el que usaremos al geometria constructiva para hacer una pieza porta pendrives de unas medidas concretas. De la misma manera crearemos un varios cubos que combinaremos con diferencias para crear los agujeros necesarios:
-
+![Captura de pantalla de 2022-11-02 23-40-41](https://user-images.githubusercontent.com/79047431/199616054-b32e003f-b82a-4089-8919-a455daff56bd.png)
+#### Reto 5: Castillo
+![Captura de pantalla de 2022-11-02 23-39-26](https://user-images.githubusercontent.com/79047431/199616103-b8777e47-af0a-401e-a09f-d31b50a3c673.png)
+#### Reto 7: Anillo de diablillo
  
 
 ## Sketcher
