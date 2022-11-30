@@ -23,7 +23,6 @@ Este retos se parece mucho al anterior, en el que usaremos al geometria construc
 ![Captura de pantalla de 2022-11-02 23-40-41](https://user-images.githubusercontent.com/79047431/199616054-b32e003f-b82a-4089-8919-a455daff56bd.png)
 #### Reto 5: Castillo
 ![Captura de pantalla de 2022-11-02 23-39-26](https://user-images.githubusercontent.com/79047431/199616103-b8777e47-af0a-401e-a09f-d31b50a3c673.png)
-#### Reto 7: Anillo de diablillo
  
 
 ## Sketcher
