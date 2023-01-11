@@ -45,5 +45,41 @@ La herramientas que más hemos usado son las siguientes:
    - Restricciones de horizontalidad  ![Captura de pantalla de 2022-10-13 20-16-02](https://user-images.githubusercontent.com/79047431/195675239-6703cbce-3a76-40a8-a1c7-ce9172f17126.png) y verticalidad ![Captura de pantalla de 2022-10-13 20-15-53](https://user-images.githubusercontent.com/79047431/195675286-13c04603-8b65-4da4-94c4-f736aa944432.png)
    - Restriccion de ángulo: obliga a dos ejes a formar un cierto ángulo ![Captura de pantalla de 2022-10-13 20-16-28](https://user-images.githubusercontent.com/79047431/195675323-8aae5032-d434-4480-9904-585d215d1d73.png)
 
+### Retos con sketcher/croquis
+#### Reto1: Moneda de corazón
+En este ejercicio haremos un corazón con sketcher gracias a la herramienta de **curvas** y las **restricciones de simetría** que harán que el corazón tenga buen aspecto. Una vez hemos creado este corazón lo extruimos a cierta altura, creamos un cilindro de un grosor algo menor y haremos una diferencia entre ambos , creando un vaciado:
+
+![Captura de pantalla de 2023-01-11 19-13-34](https://user-images.githubusercontent.com/79047431/211892642-623b629b-07e9-4d03-b471-060e6615b88b.png)
+
+
+#### Reto2: cabeza de robot
+Este ejrcicio se paree mucho al anterioir , pero en este caso el croquis que haremos tendrá más de una forma , en esta caso se compone de un rectángulo , dos circulos simulando los ojos y una curva que representa la boca del robot:
+![Captura de pantalla de 2023-01-11 19-20-00](https://user-images.githubusercontent.com/79047431/211892994-e15b274d-fb94-402b-9c19-8628f2d9334e.png)
+
+Una vez tenemos el dibujo nos iremos a la pestaña **parts** y extruiremos el sketch:
+
+![Captura de pantalla de 2023-01-11 19-19-00](https://user-images.githubusercontent.com/79047431/211893006-374dba9b-6f06-44aa-bc2c-05d959ce6d07.png)
+
+#### Reto3: Pieza de mecano
+Esta pieza es la misma que hicimos en los retos de geometria contructiva , pero ahora con la capizadad de hacer un dibujo con todas las especificaciones nos resultará mucho mas sencillo. Creamos el sketch con las medidas necesarias:
+![Captura de pantalla de 2023-01-11 19-25-04](https://user-images.githubusercontent.com/79047431/211893375-0865d492-d3d3-4a22-9255-b765b230a1e2.png)
+Finalemnte extruimos la figura en *parts* para crear la figura tridimensional final:
+![Captura de pantalla de 2023-01-11 19-25-41](https://user-images.githubusercontent.com/79047431/211893501-15f3025e-262e-4b32-9409-3584aa77b6a6.png)
+
+#### Reto4: Soporte para móvil
+Esta pieza sigue el mismo procedimiento que la anterioir , con la única diferencia de que el dibujo lo hemos hecho en el plano XZ en vez de en el XY :
+![Captura de pantalla de 2023-01-11 19-30-32](https://user-images.githubusercontent.com/79047431/211893730-160d6ba3-cdae-403f-9029-1271a25e45ed.png)
+![Captura de pantalla de 2023-01-11 19-31-18](https://user-images.githubusercontent.com/79047431/211893743-d711ba3c-7d1d-45cd-bf2e-c8ec6c403bef.png)
+
+
+#### Reto5: Ficha
+En este reto se pedía hacer una ficha simple de juego de mesa pero como el ejemplo presentado me parecía demasiado simple decidí hacer un alfil de ajedrez. Para ello he hecho el perfil del alfil con las curvas del croquis en el plano XZ:
+![Captura de pantalla de 2023-01-11 19-42-59](https://user-images.githubusercontent.com/79047431/211894099-5052bfc4-868b-4372-9b0c-b32cdbf22291.png)
+Para finalmente crear la pieza final usamos la herramienta de extrusión rotacional a lo largo de un eje ![Captura de pantalla de 2023-01-11 19-58-22](https://user-images.githubusercontent.com/79047431/211894257-a09fe245-86e3-483a-a939-f0d8b66f2a4e.png). En este caso he extruido esta pieza a lo largo del eje Z 360º , por lo que el resultado final queda como un alfil de ajedrez:
+![Captura de pantalla de 2023-01-11 19-43-39](https://user-images.githubusercontent.com/79047431/211894443-c14aa49e-4531-4e17-8a6a-1a09c12bbec7.png)
+
+
+
+
 
 
