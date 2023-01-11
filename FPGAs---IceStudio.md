@@ -10,9 +10,9 @@ En nuestra placa **Alhambra II** disponemos de la FPGA en cuestión, acompañada
 ### SESION 2
 En la segunda sesión aprenderemos el uso básico de las herramietnas y coleccions de IceStudio. Entre estas herramientas podemos encontrar constantes , entradas, salidas, cables, comentarios etc. Un elemento útil respecto a los cables es que cuando tenemos muchos cables enrevesados estos nos nublaran un poco el entendimiento del circuito por lo que podemos usar etiquetas que conecten varias partes del ciruito sin demasiadas lineas en medio. Los comentarios se escriben en Markdown y se pueden desplazar por todo el espacio de trabajo. Las entradas y salidas van en función a nuestra placa y los elementos que hayamos conectado a ella por lo que en las entradas y salidas según la configuración de nuestra alhambra nos aparecerán mas o menos elementos. Además para ver como los 'objetos' de las colecciones funcionan/ están creados internamiente podemos pinchar encima de cada uno de ellos y ver como están configurados; a veces habrá algun trozo de elemento que estará escrito con código sftware como pueden ser los valores de las constantes, pero todo sigue siendo puramente Hardware.
 
-Todos los ejercicios que he podidio realizar están en la pestaña de código dentro de la carpeta IceStudio/domadores_de_bits
+Todos los ejercicios que he podidio realizar están en la pestaña de código dentro de la carpeta IceStudio/domadores_bits
 
 ### SESION 3
 En esta sesión de prácticas hemos visto como crear señales y utilizar el tiempo en nuestros circuitos gracias al reloj del sistema , que nos dotará de la capacidad de establecer pulsos y así frecuencias a las que encender/apagar luces y otros muchas funcionalidades.
 
-Todos los ejercicios que he podidio realizar están en la pestaña de código dentro de la carpeta IceStudio/domadores_de_bits
+Todos los ejercicios que he podidio realizar están en la pestaña de código dentro de la carpeta IceStudio/señales_tiempo
