@@ -11,7 +11,7 @@ Para comenzar apuntaré una lista de atajos que nos serán utiles en un futuro:
 - presionar v + s hace que la vista se acerque al objeto seleccionado
 - Botón derecho para quitar dejar de usar la herramienta que estamos usando
 
-### RETOS
+### RETOS GEOMETRIA CONSTRUCTIVA
 #### Reto 1: Vista en mosaico 
 Cargamos el ejemplo del domo y hacemos 3 vistas diferentes , una vista frontal, una ortogonal y una planta con el botón de *vista nueva* de la pestaña *ver* y en la pestaña de ventana clickaremos en la opcion de **mosaico**. Con estas opciones podremos ver las tres vistas de un rápido vistazo.
 ![Captura de pantalla de 2022-10-17 10-27-49](https://user-images.githubusercontent.com/79047431/196128182-44a699ff-e95e-4b45-b674-8100d199915b.png)
@@ -45,7 +45,7 @@ La herramientas que más hemos usado son las siguientes:
    - Restricciones de horizontalidad  ![Captura de pantalla de 2022-10-13 20-16-02](https://user-images.githubusercontent.com/79047431/195675239-6703cbce-3a76-40a8-a1c7-ce9172f17126.png) y verticalidad ![Captura de pantalla de 2022-10-13 20-15-53](https://user-images.githubusercontent.com/79047431/195675286-13c04603-8b65-4da4-94c4-f736aa944432.png)
    - Restriccion de ángulo: obliga a dos ejes a formar un cierto ángulo ![Captura de pantalla de 2022-10-13 20-16-28](https://user-images.githubusercontent.com/79047431/195675323-8aae5032-d434-4480-9904-585d215d1d73.png)
 
-### Retos con sketcher/croquis
+### RETOS CON SKETCHER/CROQUIS
 #### Reto1: Moneda de corazón
 En este ejercicio haremos un corazón con sketcher gracias a la herramienta de **curvas** y las **restricciones de simetría** que harán que el corazón tenga buen aspecto. Una vez hemos creado este corazón lo extruimos a cierta altura, creamos un cilindro de un grosor algo menor y haremos una diferencia entre ambos , creando un vaciado:
 
