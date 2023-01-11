@@ -74,7 +74,9 @@ Esta pieza sigue el mismo procedimiento que la anterioir , con la única diferen
 
 #### Reto5: Ficha
 En este reto se pedía hacer una ficha simple de juego de mesa pero como el ejemplo presentado me parecía demasiado simple decidí hacer un alfil de ajedrez. Para ello he hecho el perfil del alfil con las curvas del croquis en el plano XZ:
+
 ![Captura de pantalla de 2023-01-11 19-42-59](https://user-images.githubusercontent.com/79047431/211894099-5052bfc4-868b-4372-9b0c-b32cdbf22291.png)
+
 Para finalmente crear la pieza final usamos la herramienta de extrusión rotacional a lo largo de un eje ![Captura de pantalla de 2023-01-11 19-58-22](https://user-images.githubusercontent.com/79047431/211894257-a09fe245-86e3-483a-a939-f0d8b66f2a4e.png). En este caso he extruido esta pieza a lo largo del eje Z 360º , por lo que el resultado final queda como un alfil de ajedrez:
 ![Captura de pantalla de 2023-01-11 19-43-39](https://user-images.githubusercontent.com/79047431/211894443-c14aa49e-4531-4e17-8a6a-1a09c12bbec7.png)
 
